@@ -1,0 +1,8 @@
+{
+  "name":"house-construction",
+  "version":"1.0.0",
+  "private":true,
+  "scripts":{"build":"esbuild src.jsx --bundle --minify --outfile=public/app.js","start":"node server.js"},
+  "dependencies":{"express":"4.22.1","mongodb":"6.21.0","react":"18.3.1","react-dom":"18.3.1"},
+  "devDependencies":{"esbuild":"0.25.12"}
+}
